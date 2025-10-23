@@ -8,14 +8,11 @@ A cross‑platform mobile app built with Expo and React Native. Use this guide t
 - npm (comes with Node) or Yarn
 - Git (optional, for cloning)
 - Expo tooling options
-  - Option A: Expo Go app on your phone (fastest to try)
-  - Option B: Android Studio (Android emulator)
-  - Option C: Xcode (iOS simulator; macOS only)
+  Expo Go app on your phone (fastest to try)
+ 
 
 Helpful docs:
 - Expo: https://docs.expo.dev/
-- Android Studio install: https://docs.expo.dev/workflow/android-studio-emulator/
-- iOS Simulator (macOS): https://docs.expo.dev/workflow/ios-simulator/
 
 ## Project Structure
 
