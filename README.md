@@ -1,4 +1,4 @@
-# PlantGo – Setup Guide
+# PlantGo – Setup Guide Suruizzzzzzzzzzzzzzzzzzzzz goodluck guys
 
 A cross‑platform mobile app built with Expo and React Native. Use this guide to install dependencies and run the app on another laptop or PC.
 
